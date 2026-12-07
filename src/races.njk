@@ -13,6 +13,8 @@ races:
         url: "https://www.strava.com/activities/21079428815/overview"
       - title: "Race Result"
         url: "https://hurratiming.com/result/48"
+      - title: "ITRA"
+        url: "https://itra.run/Races/RaceResults/The.Path.of.Agamemnon/2026/115962"
   - name: "6. Urla'da BirİZ Koşusu"
     date: "2026/09/27"
     distance: "10K"
@@ -51,6 +53,8 @@ races:
       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
     {% elif url.url.includes('strava.com') %}
       <path d="M15.387 17.944l-2.089-4.116h-3.065L15.387 24l5.15-10.172h-3.066m-7.008-5.599l2.836 5.598h4.172L10.463 0l-7 13.828h4.169"/>
+    {% elif url.url.includes('itra.run') %}
+      <path d="M14 6l-3.75 5 2.85 3.8-1.6 1.2C9.81 13.75 7 10 7 10l-6 8h22L14 6z"/>
     {% elif url.url.includes('raceresult.com') or url.url.includes('argeustiming.com') or url.url.includes('hurratiming.com') %}
       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
     {% else %}
